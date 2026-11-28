@@ -434,6 +434,82 @@ class TestProviders(unittest.TestCase):
         self.assertIn("# Prueba", respuesta.texto)
         self.assertIn("[PENDIENTE]", respuesta.texto)
 
+    def test_reintenta_los_errores_transitorios(self) -> None:
+        import urllib.error
+
+        from taller import providers
+
+        class Respuesta:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                return False
+
+            def read(self):
+                return b'{"ok": true}'
+
+        class Error429(urllib.error.HTTPError):
+            def __init__(self):
+                super().__init__("http://ejemplo.test", 429, "Too Many Requests", {}, None)
+
+            def read(self):
+                return b"demasiado ritmo"
+
+        intentos = {"n": 0}
+
+        def urlopen_falso(_request, timeout=None):
+            intentos["n"] += 1
+            if intentos["n"] < 3:
+                error = Error429()
+                self.addCleanup(error.close)
+                raise error
+            return Respuesta()
+
+        original_urlopen = providers.urllib.request.urlopen
+        original_sleep = providers.time.sleep
+        providers.urllib.request.urlopen = urlopen_falso
+        providers.time.sleep = lambda _segundos: None
+        try:
+            resultado = providers._post_json("http://ejemplo.test", {}, {}, intentos=3)
+        finally:
+            providers.urllib.request.urlopen = original_urlopen
+            providers.time.sleep = original_sleep
+        self.assertEqual(intentos["n"], 3)
+        self.assertEqual(resultado, {"ok": True})
+
+    def test_no_reintenta_un_error_definitivo(self) -> None:
+        import urllib.error
+
+        from taller import providers
+
+        class Error401(urllib.error.HTTPError):
+            def __init__(self):
+                super().__init__("http://ejemplo.test", 401, "Unauthorized", {}, None)
+
+            def read(self):
+                return b"clave incorrecta"
+
+        intentos = {"n": 0}
+
+        def urlopen_falso(_request, timeout=None):
+            intentos["n"] += 1
+            error = Error401()
+            self.addCleanup(error.close)
+            raise error
+
+        original_urlopen = providers.urllib.request.urlopen
+        original_sleep = providers.time.sleep
+        providers.urllib.request.urlopen = urlopen_falso
+        providers.time.sleep = lambda _segundos: None
+        try:
+            with self.assertRaises(providers.ProviderError):
+                providers._post_json("http://ejemplo.test", {}, {}, intentos=3)
+        finally:
+            providers.urllib.request.urlopen = original_urlopen
+            providers.time.sleep = original_sleep
+        self.assertEqual(intentos["n"], 1)
+
 
 class TestWeb(unittest.TestCase):
     """El servidor local: rutas, códigos de estado y descargas."""
