@@ -1,0 +1,41 @@
+{
+  "slug": "ciberseguridad",
+  "titulo": "Ciberseguridad para hogares y negocios",
+  "subtitulo": "Guía práctica para protegerse en el mundo digital",
+  "tipo": "mixto",
+  "idioma": "es",
+  "paginas_objetivo": 100,
+  "autor": "Taller Editorial",
+  "editorial": "Taller Editorial",
+  "anio": 2026,
+  "edicion": "1.0",
+  "licencia": "CC BY-NC-SA 4.0",
+  "nivel": "iniciación",
+  "audiencia": "Jóvenes y adultos con dificultades en el trabajo digital y las nuevas tecnologías",
+  "tono": "cercano, directo y sin alarmismo",
+  "descripcion": "Manual paso a paso para personas y pequeños negocios: contraseñas, verificación en dos pasos, phishing, dispositivos, redes, copias de seguridad y el nuevo terreno del fraude con inteligencia artificial.",
+  "advertencias": [
+    "Este libro es material educativo. Las recomendaciones de seguridad se aplican a software y servicios concretos que cambian con frecuencia: verifica siempre la documentación oficial antes de modificar la configuración de un equipo de trabajo.",
+    "No realizes pruebas sobre equipos, cuentas o redes que no sean tuyos o sobre los que no tengas autorización escrita."
+  ],
+  "temario": [
+    {"id": "01", "titulo": "El mapa de la seguridad en tu vida digital", "resumen": "Qué proteges, de quién y por dónde empiezan los ataques.", "objetivos": ["Explicar qué es un activo digital", "Distinguir amenaza, vulnerabilidad y ataque", "Ordenar los riesgos por probabilidad e impacto"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Inventario personal de cuentas y dispositivos", "palabras_objetivo": 2600},
+    {"id": "02", "titulo": "Contraseñas y gestores de contraseñas", "resumen": "Cómo crear y guardar claves que resistan los ataques automatizados.", "objetivos": ["Crear una frase de contraseña robusta", "Configurar un gestor de contraseñas", "Activar el bloqueo automático"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Migrar las cuentas principales a un gestor", "palabras_objetivo": 2600},
+    {"id": "03", "titulo": "Verificación en dos pasos y passkeys", "resumen": "La capa que evita la mayoría de los robos de cuenta.", "objetivos": ["Explicar los factores de autenticación", "Configurar una app de códigos", "Distinguir passkeys de códigos SMS"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Activar verificación resistente a phishing en el correo", "palabras_objetivo": 2600},
+    {"id": "04", "titulo": "Phishing y estafas con inteligencia artificial", "resumen": "Cómo reconocer mensajes falsos, incluso los bien redactados.", "objetivos": ["Identificar señales de phishing", "Verificar un remitente de forma independiente", "Reportar un intento"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Análisis de tres correos simulados", "palabras_objetivo": 2800},
+    {"id": "05", "titulo": "Equipos, actualizaciones y permisos", "resumen": "El equipo como primera línea de defensa.", "objetivos": ["Mantener el sistema actualizado", "Separar cuentas de usuario y administrador", "Activar el cifrado de disco"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Revisar el estado de seguridad del equipo", "palabras_objetivo": 2600},
+    {"id": "06", "titulo": "Redes, wifi y routers", "resumen": "Configurar la red de casa o del taller sin convertirla en una puerta abierta.", "objetivos": ["Cambiar la contraseña del router", "Segmentar la red de invitados", "Explicar qué hace un DNS seguro"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Auditar la configuración del router", "palabras_objetivo": 2600},
+    {"id": "07", "titulo": "Datos, copias de seguridad y ransomware", "resumen": "La red de seguridad que protege tu trabajo cuando todo sale mal.", "objetivos": ["Aplicar la regla 3-2-1", "Probar una restauración", "Reconocer los primeros signos de ransomware"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Restaurar un archivo desde una copia de seguridad", "palabras_objetivo": 2700},
+    {"id": "08", "titulo": "Privacidad al usar inteligencia artificial", "resumen": "Qué datos no debes pegar en un chat y por qué.", "objetivos": ["Clasificar información sensible", "Aplicar la regla de no pegar datos", "Redactar información antes de usarla"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Sanear un documento antes de resumirlo", "palabras_objetivo": 2600},
+    {"id": "09", "titulo": "Protección de menores en el entorno digital", "resumen": "Ajustes, conversaciones y señales de alerta.", "objetivos": ["Configurar controles parentales", "Explicar el consentimiento y la Privacidad", "Reconocer señales de riesgo"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Revisar juntos los ajustes de una cuenta", "palabras_objetivo": 2600},
+    {"id": "10", "titulo": "Tu plan de seguridad personal y del negocio", "resumen": "Consolidar todo en un plan de 30 días y medirlo.", "objetivos": ["Construir un plan priorizado", "Definir responsables y fechas", "Medir el progreso"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Plan de 30 días con responsables y métricas", "palabras_objetivo": 2700}
+  ],
+  "fuentes_sugeridas": [
+    {"titulo": "NIST Cybersecurity Framework (CSF) 2.0", "url": "https://www.nist.gov/cyberframework", "editor": "NIST", "fecha_publicacion": "2024-02", "tipo": "norma"},
+    {"titulo": "NIST SP 800-63B-4 Digital Identity Guidelines", "url": "https://pages.nist.gov/800-63-4/sp800-63b.html", "editor": "NIST", "fecha_publicacion": "2025", "tipo": "norma"},
+    {"titulo": "Implementing Phishing-Resistant MFA (fact sheet)", "url": "https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf", "editor": "CISA", "fecha_publicacion": "2022-08", "tipo": "guia"},
+    {"titulo": "Secure Our World: phishing guidance", "url": "https://www.cisa.gov/secure-our-world", "editor": "CISA", "fecha_publicacion": "2024", "tipo": "guia"},
+    {"titulo": "OWASP Top 10 for LLM Applications", "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/", "editor": "OWASP", "fecha_publicacion": "2025", "tipo": "guia"},
+    {"titulo": "Small Business Cybersecurity: No-Nonsense Guide (NIST CSWP 50)", "url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.50.pdf", "editor": "NIST", "fecha_publicacion": "2024", "tipo": "guia"}
+  ]
+}

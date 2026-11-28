@@ -1,0 +1,42 @@
+{
+  "slug": "impresoras",
+  "titulo": "Reparación y detección temprana de impresoras",
+  "subtitulo": "Diagnóstico por síntomas para técnicos y talleres",
+  "tipo": "procedural",
+  "idioma": "es",
+  "paginas_objetivo": 100,
+  "autor": "Taller Editorial",
+  "editorial": "Taller Editorial",
+  "anio": 2026,
+  "edicion": "1.0",
+  "licencia": "CC BY-NC-SA 4.0",
+  "nivel": "iniciación-intermedio",
+  "audiencia": "Jóvenes y adultos en formación técnica que se inician en el mantenimiento de impresoras",
+  "tono": "técnico pero comprensible, con Procedures paso a paso",
+  "descripcion": "Manual de taller para diagnosticar averías de impresión antes de cambiar piezas: lectura de síntomas, códigos de error, patrones de prueba, limpieza segura, calibración y criterios de garantía.",
+  "advertencias": [
+    "Desconecta la impresora de la corriente antes de abrirla. Las fuentes de alimentación y los fusores siguen acumulando carga eléctrica después de apagar.",
+    "No introduzcas objetos en los orificios del cabezal: muchas impresoras de inyección de tinta no tienen una boquilla reemplazable por separado y un daño en el cabezal obliga a cambiar el conjunto completo.",
+    "Los procedimientos de limpieza profunda varían por modelo. Consulta siempre el manual del fabricante de tu equipo antes de ejecutar una limpieza forzada.",
+    "Trabaja con descarga electrostática protegida (pulseras ESD) al manipular cabezales y placas; una descarga estática puede inutilizar una placa nueva.",
+    "La garantía puede quedar anulada si se interviene el equipo sin autorización del fabricante. Registra siempre número de serie, fecha y procedimiento aplicado."
+  ],
+  "temario": [
+    {"id": "01", "titulo": "Anatomía de una impresora y sus familias", "resumen": "Inyección de tinta, láser, tambor, fusor y consumibles.", "objetivos": ["Identificar la tecnología del equipo", "Localizar los componentes principales", "Diferenciar consumible y pieza"], "secciones": ["Antes de empezar", "Herramientas y materiales", "Pasos", "Si algo sale mal", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Identificar un equipo y sus consumibles", "palabras_objetivo": 2600},
+    {"id": "02", "titulo": "Leer los síntomas: la tabla de diagnóstico", "resumen": "Bandejas, rayas, fantasma, tinta débil, atascos.", "objetivos": ["Clasificar el síntoma", "Relacionar síntoma y causa probable", "Elegir la primera prueba"], "secciones": ["Antes de empezar", "Herramientas y materiales", "Pasos", "Si algo sale mal", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Diagnóstico guiado de 5 casos", "palabras_objetivo": 2900},
+    {"id": "03", "titulo": "Códigos de error y estados de mantenimiento", "resumen": "Cómo interpretar los mensajes de HP, Canon y Epson.", "objetivos": ["Leer un código de error", "Identificar un estado de tinta o fusor", "Registrar el historial de errores"], "secciones": ["Antes de empezar", "Herramientas y materiales", "Pasos", "Si algo sale mal", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Decodificar cinco mensajes de error", "palabras_objetivo": 2600},
+    {"id": "04", "titulo": "Patrones de prueba y chequeo de inyectores", "resumen": "El nozzle check como herramienta de diagnóstico.", "objetivos": ["Imprimir un patrón de nozzles", "Interpretar líneas rotas", "Decidir si limpiar o reemplazar"], "secciones": ["Antes de empezar", "Herramientas y materiales", "Pasos", "Si algo sale mal", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Evaluar un patrón con 3colorguía", "palabras_objetivo": 2700},
+    {"id": "05", "titulo": "Mantenimiento preventivo y consumibles", "resumen": "Tinta, tambor, fusor y papel: desgaste y calendario.", "objetivos": ["Planificar el mantenimiento mensual", "Controlar el nivel de consumibles", "Almacenar correctamente el equipo"], "secciones": ["Antes de empezar", "Herramientas y materiales", "Pasos", "Si algo sale mal", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Plan de mantenimiento de un parque de equipos", "palabras_objetivo": 2600},
+    {"id": "06", "titulo": "Limpieza segura del cabezal y del recorrido", "resumen": "Limpieza mecánica, limpieza por software y lo que nunca debes hacer.", "objetivos": ["Aplicar la jerarquía de limpieza", "Limpiar rods y rodillos sin dañar", "Documentar la intervención"], "secciones": ["Antes de empezar", "Herramientas y materiales", "Pasos", "Si algo sale mal", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Limpieza de rods y recorrido de carro", "palabras_objetivo": 2800},
+    {"id": "07", "titulo": "Calibración de color y alineación", "resumen": "Corregir la deriva de color y la impresión torcida.", "objetivos": ["Calibrar la salida de color", "Alinear el cabezal", "Verificar la calidad tras la calibración"], "secciones": ["Antes de empezar", "Herramientas y materiales", "Pasos", "Si algo sale mal", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Calibración completa con página de prueba", "palabras_objetivo": 2600},
+    {"id": "08", "titulo": "Controladores, red y cola de impresión", "resumen": "Cuando el problema no es la impresora sino la comunicación.", "objetivos": ["Diagnosticar un atasco de cola", "Configurar la impresión en red", "Actualizar o reinstalar controladores"], "secciones": ["Antes de empezar", "Herramientas y materiales", "Pasos", "Si algo sale mal", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Resolver una impresión en cola bloqueada", "palabras_objetivo": 2600},
+    {"id": "09", "titulo": "Reparación de fallos mecánicos y electrónicos", "resumen": "Fusor, unidad de tambor, cabezal y placa: criterios de reparación.", "objetivos": ["Evaluar si compensa la reparación", "Aplicar criterios de garantía", "Registrar el parte de trabajo"], "secciones": ["Antes de empezar", "Herramientas y materiales", "Pasos", "Si algo sale mal", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Presupuesto de reparación con criterio de garantía", "palabras_objetivo": 2800},
+    {"id": "10", "titulo": "Procedimiento de taller y continuidad operativa", "resumen": "TOMA, diagnóstico, comunicación al cliente y stocked de repuestos.", "objetivos": ["Aplicar un flujo de taller", "Comunicar el diagnóstico al cliente", "Dimensionar un stock mínimo"], "secciones": ["Antes de empezar", "Herramientas y materiales", "Pasos", "Si algo sale mal", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Simulación completa de una entrada de taller", "palabras_objetivo": 2700}
+  ],
+  "fuentes_sugeridas": [
+    {"titulo": "HP: How to clean the printhead (inkjet)", "url": "https://www.hp.com/us-en/tech-takes/printers/maintenance/how-to-clean-printhead.html", "editor": "HP", "fecha_publicacion": "2024", "tipo": "fabricante"},
+    {"titulo": "Epson: Printer problems and troubleshooting", "url": "https://epson.com/support/printer-problems", "editor": "Epson", "fecha_publicacion": "2025", "tipo": "fabricante"},
+    {"titulo": "Canon: Manuals and product support", "url": "https://www.icanon.com/", "editor": "Canon", "fecha_publicacion": "2025", "tipo": "fabricante"},
+    {"titulo": "iFixit: Printer repair guides", "url": "https://www.ifixit.com/Device/Printer", "editor": "iFixit", "fecha_publicacion": "2025", "tipo": "guia"}
+  ]
+}

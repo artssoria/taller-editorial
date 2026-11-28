@@ -1,0 +1,161 @@
+{
+  "fuentes": [
+    {
+      "id": "S-001",
+      "titulo": "The NIST Cybersecurity Framework (CSF) 2.0",
+      "url": "https://www.nist.gov/cyberframework",
+      "editor": "National Institute of Standards and Technology (NIST)",
+      "fecha_publicacion": "2024-02",
+      "tipo": "marco de referencia",
+      "notas": "Marco base para organizar medidas de seguridad (Identificar, Proteger, Detectar, Responder, Recuperar).",
+      "claims": ["Identificar y proteger los activos críticos", "Organizar controles de seguridad por función"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    },
+    {
+      "id": "S-002",
+      "titulo": "NIST SP 800-63B-4: Digital Identity Guidelines (Authentication and Authenticator Management)",
+      "url": "https://pages.nist.gov/800-63-4/sp800-63b.html",
+      "editor": "National Institute of Standards and Technology (NIST)",
+      "fecha_publicacion": "2025",
+      "tipo": "guía técnica",
+      "notas": "Recomendaciones sobre contraseñas, verificación multifactor y autenticadores resistentes a phishing.",
+      "claims": ["Usar frases de contraseña largas y únicas", "Preferir autenticadores resistentes a phishing"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    },
+    {
+      "id": "S-003",
+      "titulo": "Fact Sheet: Implementing Phishing-Resistant MFA",
+      "url": "https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf",
+      "editor": "CISA (Cybersecurity and Infrastructure Security Agency)",
+      "fecha_publicacion": "2022-08",
+      "tipo": "ficha técnica",
+      "notas": "Los autenticadores criptográficos (FIDO2/WebAuthn) son el nivel más fuerte; SMS es último recurso.",
+      "claims": ["La MFA resistente a phishing es la defensa clave frente al robo de cuentas"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    },
+    {
+      "id": "S-004",
+      "titulo": "OWASP GenAI Security Project (Top 10 for LLM and Agentic Applications)",
+      "url": "https://genai.owasp.org/",
+      "editor": "OWASP Foundation",
+      "fecha_publicacion": "2025",
+      "tipo": "guía técnica",
+      "notas": "Catálogo de riesgos para aplicaciones con modelos: inyección de instrucciones, fugas de datos, uso indebido de herramientas.",
+      "claims": ["La inyección de instrucciones es un riesgo de primer orden", "El uso de herramientas amplía la superficie de ataque"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    },
+    {
+      "id": "S-005",
+      "titulo": "Model Context Protocol (MCP) Specification",
+      "url": "https://modelcontextprotocol.io/specification/latest",
+      "editor": "Model Context Protocol project",
+      "fecha_publicacion": "2026",
+      "tipo": "especificación",
+      "notas": "Protocolo abierto para conectar modelos con herramientas, recursos y plantillas de indicaciones.",
+      "claims": ["MCP estandariza cómo un modelo accede a herramientas externas", "La autorización en MCP es opcional y depende de la implementación"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    },
+    {
+      "id": "S-006",
+      "titulo": "Agent2Agent (A2A) Protocol Specification",
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "editor": "A2A Protocol project (Linux Foundation)",
+      "fecha_publicacion": "2026",
+      "tipo": "especificación",
+      "notas": "Protocolo para que agentes distintos se descubran y colaboren mediante tarjetas de agente y tareas.",
+      "claims": ["A2A define la comunicación entre agentes heterogéneos", "La tarjeta de agente describe capacidades y requisitos de autenticación"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    },
+    {
+      "id": "S-007",
+      "titulo": "Model Context Protocol (MCP) Security Design Considerations",
+      "url": "https://www.nsa.gov/Portals/75/documents/Cybersecurity/CSI_MCP_SECURITY.pdf",
+      "editor": "National Security Agency (NSA)",
+      "fecha_publicacion": "2026-03",
+      "tipo": "guía técnica",
+      "notas": "Riesgos de confianza implícita, invocación dinámica de herramientas y ciclo de vida de credenciales en MCP.",
+      "claims": ["No se deben reenviar credenciales de un usuario a un servidor de herramientas", "La invocación dinámica de herramientas amplía el riesgo"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    },
+    {
+      "id": "S-008",
+      "titulo": "Draft: Agentic AI Security Best Practices Guide",
+      "url": "https://github.com/aaif/wg-security-and-privacy/blob/main/deliverables/DRAFT-agentic-ai-security-best-practices-guide.md",
+      "editor": "AI Agent Security Working Group",
+      "fecha_publicacion": "2026",
+      "tipo": "guía técnica (borrador)",
+      "notas": "Catálogo de controles para aplicaciones agénticas: confianza de herramientas, trazabilidad, mínimo privilegio.",
+      "claims": ["La trazabilidad de cada invocación de herramienta es un control crítico", "El mínimo privilegio reduce el impacto de una acción incorrecta"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    },
+    {
+      "id": "S-009",
+      "titulo": "Content Authenticity Initiative: How it works",
+      "url": "https://contentauthenticity.org/how-it-works",
+      "editor": "Content Authenticity Initiative (CAI)",
+      "fecha_publicacion": "2025",
+      "tipo": "especificación",
+      "notas": "Content Credentials/C2PA: metadatos verificables sobre el origen e historial de un archivo digital.",
+      "claims": ["Los credenciales de contenido son metadatos verificables, no una certificación de veracidad"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    },
+    {
+      "id": "S-010",
+      "titulo": "C2PA Technical Specification",
+      "url": "https://spec.c2pa.org/",
+      "editor": "Coalition for Content Provenance and Authenticity (C2PA)",
+      "fecha_publicacion": "2026",
+      "tipo": "especificación",
+      "notas": "Manifiestos firmados que registran la procedencia del contenido; la manipulación se hace detectable.",
+      "claims": ["La procedencia de contenido se protege con firmas criptográficas"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    },
+    {
+      "id": "S-011",
+      "titulo": "The Open Source AI Definition (OSAID)",
+      "url": "https://opensource.org/ai/open-source-ai-definition",
+      "editor": "Open Source Initiative (OSI)",
+      "fecha_publicacion": "2024-10",
+      "tipo": "definición",
+      "notas": "Criterios para considerar un sistema de IA como software libre: uso, modificación y redistribución con datos y parámetros.",
+      "claims": ["Un modelo con pesos abiertos no es automáticamente software libre", "La definición exige freedoms sobre datos y parámetros"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    },
+    {
+      "id": "S-012",
+      "titulo": "Open Source and the Future of AI (Research Report 2026)",
+      "url": "https://www.linuxfoundation.org/hubfs/Research%20Reports/Open%20Source%20and%20the%20Future%20of%20AI_Report_2026.pdf",
+      "editor": "Linux Foundation",
+      "fecha_publicacion": "2026",
+      "tipo": "informe",
+      "notas": "El software libre aparece en toda la pila de IA: protocolos, modelos e infraestructura.",
+      "claims": ["Protocolos abiertos como MCP y A2A son parte de la infraestructura de IA"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    },
+    {
+      "id": "S-013",
+      "titulo": "State of Open Source in AI (Spring 2026)",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026",
+      "editor": "Hugging Face",
+      "fecha_publicacion": "2026",
+      "tipo": "informe",
+      "notas": "Crecimiento de modelos, datasets y herramientas abiertas y su reutilización por empresas.",
+      "claims": ["Los modelos abiertos se reutilizan y especializan en miles de aplicaciones"],
+      "consultada": "2026-01-01",
+      "estado": "referencia"
+    }
+  ],
+  "actualizado": "2026-01-01"
+}

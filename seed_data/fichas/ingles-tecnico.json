@@ -1,0 +1,40 @@
+{
+  "slug": "ingles-tecnico",
+  "titulo": "Inglés técnico para programadores",
+  "subtitulo": "Leer documentación, escribir código y comunicarte con tu equipo",
+  "tipo": "lenguaje",
+  "idioma": "es",
+  "paginas_objetivo": 100,
+  "autor": "Taller Editorial",
+  "editorial": "Taller Editorial",
+  "anio": 2026,
+  "edicion": "1.0",
+  "licencia": "CC BY-NC-SA 4.0",
+  "nivel": "A2-B1 (se parte de cero técnico)",
+  "audiencia": "Personas que programan o hacen soporte y necesitan inglés técnico",
+  "tono": "práctico, con ejemplos reales y traducciones",
+  "descripcion": "Curso libro de inglés aplicado a la programación: documentación, mensajes de error, commits, revisiones de código, tickets, reuniones y documentación, con glosario bilingüe y ejercicios de lectura.",
+  "advertencias": [
+    "El inglés técnico cambia rápido en el sector: los nombres de funciones y librerías se escriben siempre en inglés aunque la documentación esté traducida.",
+    "Este material es una base de autoestudio. Para alcanzar un nivel profesional de comunicación conviene complementar con práctica oral y con mentorías."
+  ],
+  "temario": [
+    {"id": "01", "titulo": "Cómo aprendes inglés técnico (y por qué no es inglés de negocios)", "resumen": "Mapa de las 4 habilidades que necesitas.", "objetivos": ["Diagnosticar tu nivel actual", "Ordenar las 4 habilidades", "Crear una rutina de 20 minutos"], "secciones": ["Vocabulario clave", "Explicación y ejemplos", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Diagnóstico inicial y plan de 30 días", "palabras_objetivo": 2500},
+    {"id": "02", "titulo": "Leer documentación y stack traces", "resumen": "La lectura técnica es un idioma con sus propias reglas.", "objetivos": ["Leer una referencia de API", "Extraer información de un mensaje de error", "Localizar la sección útil de una documentación larga"], "secciones": ["Vocabulario clave", "Explicación y ejemplos", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Leer 3 mensajes de error y extraer la causa", "palabras_objetivo": 2700},
+    {"id": "03", "titulo": "Vocabulario de código, Git y despliegue", "resumen": "Las 200 palabras que aparecen todos los días.", "objetivos": ["Usar el vocabulario de commits y PRs", "Nombrar errores y excepciones", "Describir despliegues"], "secciones": ["Vocabulario clave", "Explicación y ejemplos", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Tarjetas de vocabulario por categorías", "palabras_objetivo": 2800},
+    {"id": "04", "titulo": "Escribir código, nombres y comentarios", "resumen": "Nombres claros y comentarios que no envejecen mal.", "objetivos": ["Escribir nombres autoexplicativos", "Redactar un docstring útil", "Evitar comentarios redundantes"], "secciones": ["Vocabulario clave", "Explicación y ejemplos", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Renombrar 10 variables para que se entiendan", "palabras_objetivo": 2600},
+    {"id": "05", "titulo": "Commits, pull requests y code review", "resumen": "Escribir mensajes que se entienden a la primera.", "objetivos": ["Escribir un mensaje de commit normalizado", "Redactar una descripción de PR", "Responder a comentarios de revisión"], "secciones": ["Vocabulario clave", "Explicación y ejemplos", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Reescribir 5 commits deficientes", "palabras_objetivo": 2700},
+    {"id": "06", "titulo": "Tickets, incidencias y comunicación de errores", "resumen": "Contar un fallo con precisión y sin buscar culpables.", "objetivos": ["Redactar un informe reproducible", "Priorizar con criterio técnico", "Escalar con la información justa"], "secciones": ["Vocabulario clave", "Explicación y ejemplos", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Escribir un informe de incidencia completo", "palabras_objetivo": 2600},
+    {"id": "07", "titulo": "Reuniones, dailies y demostraciones", "resumen": "Hablar claro en reuniones técnicas en tiempo real.", "objetivos": ["Hacer una actualización de estado", "Pedir ayuda con contexto", "Tomar notas accionables"], "secciones": ["Vocabulario clave", "Explicación y ejemplos", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Simulación de daily de 2 minutos", "palabras_objetivo": 2600},
+    {"id": "08", "titulo": "Correo electrónico y documentación escrita", "resumen": "Escribir para que la otra persona pueda actuar.", "objetivos": ["Aplicar la técnica de la frase corta", "Escribir un correo de petición", "Simplificar un texto técnico"], "secciones": ["Vocabulario clave", "Explicación y ejemplos", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Reescribir un correo técnico complejo", "palabras_objetivo": 2600},
+    {"id": "09", "titulo": "Escuchar y pronunciar lo técnico", "resumen": "Reconocer palabras técnicas habladas.", "objetivos": ["Reconocer términos fonéticamente", "Pedir repetición con educación", "Presentar un proyecto en 5 minutos"], "secciones": ["Vocabulario clave", "Explicación y ejemplos", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Shadowing de una charla técnica", "palabras_objetivo": 2500},
+    {"id": "10", "titulo": "Plan de 30 días y portfolio en inglés", "resumen": "Cerrar el ciclo: práctica, evidencia y carpeta profesional.", "objetivos": ["Diseñar un plan de 30 días", "Documentar un proyecto en inglés", "Medir tu progreso"], "secciones": ["Vocabulario clave", "Explicación y ejemplos", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "README de proyecto en inglés y autoevaluación", "palabras_objetivo": 2600}
+  ],
+  "fuentes_sugeridas": [
+    {"titulo": "Google for Developers: Technical Writing courses", "url": "https://developers.google.com/tech-writing", "editor": "Google", "fecha_publicacion": "2024", "tipo": "curso"},
+    {"titulo": "IEEE Std 1012-2024 System, Software and Hardware Verification and Validation", "url": "https://standards.ieee.org/ieee/1012/7324", "editor": "IEEE", "fecha_publicacion": "2024", "tipo": "norma"},
+    {"titulo": "ASD-STE100 Simplified Technical English", "url": "https://www.asd-ste100.org/", "editor": "ASD", "fecha_publicacion": "2023", "tipo": "norma"},
+    {"titulo": "Cambridge Dictionary: English Grammar", "url": "https://dictionary.cambridge.org/grammar/", "editor": "Cambridge University Press", "fecha_publicacion": "2024", "tipo": "referencia"},
+    {"titulo": "Merriam-Webster Dictionary", "url": "https://www.merriam-webster.com/", "editor": "Merriam-Webster", "fecha_publicacion": "2024", "tipo": "referencia"}
+  ]
+}

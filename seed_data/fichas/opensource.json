@@ -1,0 +1,41 @@
+{
+  "slug": "opensource",
+  "titulo": "Open source: la nueva ventana al software libre",
+  "subtitulo": "Cómo funciona, cómo se usa y cómo se participa",
+  "tipo": "conceptual",
+  "idioma": "es",
+  "paginas_objetivo": 100,
+  "autor": "Taller Editorial",
+  "editorial": "Taller Editorial",
+  "anio": 2026,
+  "edicion": "1.0",
+  "licencia": "CC BY-NC-SA 4.0",
+  "nivel": "iniciación",
+  "audiencia": "Jóvenes y adultos con dificultades en el trabajo digital que quieren entender y usar software libre",
+  "tono": "cercano, con casos de uso cotidianos",
+  "descripcion": "Guía para entender qué es el software libre, qué diferencia hay entre software libre y software de código abierto, cómo se leen las licencias, cómo se contribuye a un proyecto y por qué importa en la era de la inteligencia artificial.",
+  "advertencias": [
+    "Las licencias de software y las definiciones legales cambian según el país. Antes de usar código en un producto comercial, revisa la licencia y, si hay dudas, consulta con el área legal.",
+    "Un modelo con pesos abiertos no es necesariamente software libre: la definición de la OSI exige y acuerdos sobre datos y sobre las cláusulas del modelo.",
+    "Instalar software de terceros implica aceptar sus riesgos: verifica el origen, las firmas y el historial del proyecto antes de usarlo en un equipo que trabaja."
+  ],
+  "temario": [
+    {"id": "01", "titulo": "Qué es el software libre y qué no es", "resumen": "Definiciones, historia y las cuatro freedoms.", "objetivos": ["Explicar las cuatro libertades", "Distinguir libre de gratuito", "Reconocer el software propietario"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Clasificar 10 programas según su licencia", "palabras_objetivo": 2600},
+    {"id": "02", "titulo": "Licencias: qué te permiten y qué te obligan a hacer", "resumen": "MIT, Apache, GPL y AGPL en lenguaje llano.", "objetivos": ["Leer una licencia en 5 minutos", "Explicar copyleft", "Elegir licencia al publicar un proyecto"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Comparar MIT, Apache y GPL en un caso concreto", "palabras_objetivo": 2800},
+    {"id": "03", "titulo": "Cómo se trabaja en un proyecto abierto", "resumen": "Git, forks, issues, pull requests y gobernanza.", "objetivos": ["Explicar el flujo de contribución", "Describir roles de una comunidad", "Leer las reglas de contribución"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Simular una contribución completa en un repositorio real", "palabras_objetivo": 2700},
+    {"id": "04", "titulo": "Linux, el escritorio y el móvil", "resumen": "Sistemas operativos libres en la práctica diaria.", "objetivos": ["Instalar y probar Linux", "Elegir una distribución", "Migrar un equipo"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Probar Linux en USB sin tocar el disco", "palabras_objetivo": 2700},
+    {"id": "05", "titulo": "Autoalojamiento, contenedores y nube", "resumen": "Controlar tus servicios sin depender de un cierre.", "objetivos": ["Explicar el autoalojamiento", "Instalar un servicio en un contenedor", "Elegir entre nube y servidor propio"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Publicar un servicio propio con copia de seguridad", "palabras_objetivo": 2700},
+    {"id": "06", "titulo": "Modelos abiertos: el nuevo terreno de la IA", "resumen": "Pesos abiertos, inferencia local y licencias de modelos.", "objetivos": ["Explicar la diferencia entre pesos abiertos y código abierto", "Ejecutar un modelo en local", "Revisar la licencia de un dataset"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Comparar un modelo abierto y uno propietario en una tarea real", "palabras_objetivo": 2800},
+    {"id": "07", "titulo": "Protocolos abiertos e interoperabilidad", "resumen": "MCP, A2A y el por qué de los estándares comunes.", "objetivos": ["Explicar qué es un protocolo", "Describir el papel de MCP y A2A", "Evaluar el dependencia de un proveedor"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Conectar dos herramientas usando un protocolo abierto", "palabras_objetivo": 2700},
+    {"id": "08", "titulo": "Seguridad del software libre: cadena de suministro", "resumen": "Dependencias, SBOM y riesgo real.", "objetivos": ["Explicar el riesgo de las dependencias", "Leer un SBOM", "Aplicar una política de actualización"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Auditar dependencias de un proyecto y actualizar una", "palabras_objetivo": 2700},
+    {"id": "09", "titulo": "Comunidad, negocio y sostenibilidad", "resumen": "Cómo se sostiene el software libre.", "objetivos": ["Explicar los modelos de financiación", "Reconocer el trabajo de mantenimiento", "Valorar la documentación como producto"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Analizar cómo se financia un proyecto que usas", "palabras_objetivo": 2500},
+    {"id": "10", "titulo": "Tu ruta de 10 pasos dentro del software libre", "resumen": "Un plan para pasar de usuario a participante.", "objetivos": ["Diseñar una ruta de participación", "Documentar un proyecto propio", "Medir el aprendizaje"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Plan de 10 pasos con hitos y entregables", "palabras_objetivo": 2700}
+  ],
+  "fuentes_sugeridas": [
+    {"titulo": "Open Source Definition (OSI)", "url": "https://opensource.org/osd", "editor": "Open Source Initiative", "fecha_publicacion": "2025", "tipo": "definicion"},
+    {"titulo": "Open Source AI Definition (OSAID)", "url": "https://opensource.org/ai/open-source-ai-definition", "editor": "OSI", "fecha_publicacion": "2024-10", "tipo": "definicion"},
+    {"titulo": "Open Source and the Future of AI (report 2026)", "url": "https://www.linuxfoundation.org/hubfs/Research%20Reports/Open%20Source%20and%20the%20Future%20of%20AI_Report_2026.pdf", "editor": "Linux Foundation", "fecha_publicacion": "2026", "tipo": "informe"},
+    {"titulo": "State of Open Source in AI (Spring 2026)", "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026", "editor": "Hugging Face", "fecha_publicacion": "2026", "tipo": "informe"},
+    {"titulo": "OpenSSF: Software Bill of Materials", "url": "https://openssf.org/projects/sbom/", "editor": "OpenSSF", "fecha_publicacion": "2025", "tipo": "guia"}
+  ]
+}

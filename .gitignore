@@ -1,0 +1,29 @@
+# Datos de trabajo: no se versionan.
+TallerEditorial/
+*.sqlite3
+config/provedores.json
+proyectos/
+
+# Exportaciones generadas.
+export/
+*.pdf
+*.epub
+
+# Python.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Editores y sistemas operativos.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Sistema.
+*.log
+.DS_Store

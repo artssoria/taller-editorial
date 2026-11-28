@@ -1,0 +1,41 @@
+{
+  "slug": "edicion-ia",
+  "titulo": "Edición y post-producción con inteligencia artificial",
+  "subtitulo": "Fotografía y video:Del material bruto a la entrega final",
+  "tipo": "mixto",
+  "idioma": "es",
+  "paginas_objetivo": 100,
+  "autor": "Taller Editorial",
+  "editorial": "Taller Editorial",
+  "anio": 2026,
+  "edicion": "1.0",
+  "licencia": "CC BY-NC-SA 4.0",
+  "nivel": "iniciación-intermedio",
+  "audiencia": "Fotógrafos, editores de video y estudiantes de comunicación con dificultades en el trabajo digital",
+  "tono": "práctico, con criterios éticos y legales",
+  "descripcion": "Manual de post-producción asistida por IA: corrección de color, retoque generativo, upscaling, montaje de video, subtitulado, procedencia del contenido (C2PA), consentimiento de imagen y entrega al cliente.",
+  "advertencias": [
+    "Revisa los términos de licencia de cada herramienta antes de usarla en trabajo comercial: muchas separa el uso con fines comerciales y la generación con material de clientes.",
+    "No generes ni edites la imagen de una persona real sin su consentimiento. En muchos países el derecho de imagen y la protección de datos se aplican a la imagen digital.",
+    "Declara el uso de IA cuando el cliente, la plataforma o la ley lo exijan. Conserva la evidencia de las herramientas empleadas.",
+    "Las marcas de agua, los metadatos de procedencia y los flujos de trabajo cambian con mucha rapidez en este campo: verifica el comportamiento actual de cada servicio."
+  ],
+  "temario": [
+    {"id": "01", "titulo": "El flujo de trabajo con IA y dónde decide la persona", "resumen": "Reparto de roles entre herramienta y criterio profesional.", "objetivos": ["Mapear el flujo de post-producción", "Definir qué no se delega a la IA", "Documentar las herramientas usadas"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Diagrama de flujo con puntos de control humano", "palabras_objetivo": 2600},
+    {"id": "02", "titulo": "Importación, organización y metadatos", "resumen": "Preparar el material bruto sin perder información.", "objetivos": ["Crear una estructura de carpetas", "Aplicar una nomenclatura", "Preservar los metadatos originales"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Ordenar 50 archivos con nomenclatura consistente", "palabras_objetivo": 2500},
+    {"id": "03", "titulo": "Corrección de color asistida", "resumen": "Revelado automático, consistencia y piel.", "objetivos": ["Comparar revelado automático y manual", "Ajustar tono piel con criterio", "Unificar series"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Igualar una serie de 8 fotos", "palabras_objetivo": 2800},
+    {"id": "04", "titulo": "Retoque y relleno generativo: límites éticos", "resumen": "Qué se puede y qué no conviene expandir con IA.", "objetivos": ["Identificar usos aceptables", "Documentar el uso generativo", "Evitar la manipulación engañosa"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Retocar sin perder la verdad del original", "palabras_objetivo": 2700},
+    {"id": "05", "titulo": "Reducción de ruido y ampliación", "resumen": "Upscaling con criterio y controles de calidad.", "objetivos": ["Distinguir ruido y textura", "Elegir factor de ampliación", "Verificar artefactos"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Ampliar una imagen y verificar a 200%", "palabras_objetivo": 2600},
+    {"id": "06", "titulo": "Video: montaje, detección de escenas y reencuadre", "resumen": "Acelerar el corte sin perder el relato.", "objetivos": ["Detectar escenas automáticamente", "Aplicar reencuadre automático", "Corregir manualmente lo que la IA erró"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Montaje asistido de un clip de 3 minutos", "palabras_objetivo": 2800},
+    {"id": "07", "titulo": "Video generativo y consistencia de personajes", "resumen": "Lo que la generación todavía no resuelve.", "objetivos": ["Reconocer problemas de consistencia", "Planificar una toma generativa", "Elegir entre generación yen estudio"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Comparar tres enfoques para una escena difícil", "palabras_objetivo": 2700},
+    {"id": "08", "titulo": "Sonido, subtítulos y doblaje", "resumen": "Accesibilidad y limpieza de audio.", "objetivos": ["Limpiar ruido de audio", "Generar y corregir subtítulos", "Verificar sincronía"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Subtitular un clip de 2 minutos", "palabras_objetivo": 2600},
+    {"id": "09", "titulo": "Procedencia del contenido, consentimiento y licencias", "resumen": "C2PA, Content Credentials y permisos de imagen.", "objetivos": ["Explicar la procedencia de un archivo", "Registrar consentimiento de personas", "Revisar licencias de uso"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Auditar la procedencia de una entrega", "palabras_objetivo": 2700},
+    {"id": "10", "titulo": "Entrega al cliente, versionado y control de calidad", "resumen": "El último 10 % decide si el trabajo se aprueba.", "objetivos": ["Preparar versiones de entrega", "Aplicar un checklist de control de calidad", "Archivar el proyecto"], "secciones": ["En palabras simples", "Cómo funciona", "En la práctica", "Errores frecuentes", "Checklist", "Práctica", "Mini-test"], "practica": "Entrega final con informe de técnicas usadas", "palabras_objetivo": 2600}
+  ],
+  "fuentes_sugeridas": [
+    {"titulo": "Content Authenticity Initiative: How it works", "url": "https://contentauthenticity.org/how-it-works", "editor": "CAI", "fecha_publicacion": "2025", "tipo": "estandar"},
+    {"titulo": "C2PA Technical Specification", "url": "https://spec.c2pa.org/", "editor": "C2PA", "fecha_publicacion": "2025", "tipo": "estandar"},
+    {"titulo": "Adobe: Content Credentials overview", "url": "https://helpx.adobe.com/creative-cloud/apps/adobe-content-authenticity/content-credentials/overview.html", "editor": "Adobe", "fecha_publicacion": "2025", "tipo": "fabricante"},
+    {"titulo": "Runway: Terms of Use and AI video models", "url": "https://runwayml.com/terms-of-use", "editor": "Runway", "fecha_publicacion": "2025", "tipo": "legal"}
+  ]
+}

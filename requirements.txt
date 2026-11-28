@@ -1,0 +1,8 @@
+# Taller Editorial no tiene dependencias de terceros: solo biblioteca estándar.
+# Este archivo sirve para que las herramientas de instalación puedan usarlo de
+# forma explícita y para dejar constancia de la decisión.
+
+# Python >= 3.11
+#
+# Instalación:  python3 -m pip install -r requirements.txt
+# (no instala nada; la lista está vacía a propósito)
